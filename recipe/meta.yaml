@@ -3,7 +3,7 @@
 
 package:
   name: r-scorecard
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bb633cf25da9be17358ac48cd97441dc3663f1af6eec62a850692e3e2ae16d72
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
